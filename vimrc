@@ -150,7 +150,7 @@ function! RunFile()
   elseif l:ext ==# 'sh'
     execute '!clear && /usr/bin/time -p bash ' . l:file
   elseif l:ext ==# 'cpp'
-    execute '!clear && g++ --std=c++17 ' . l:file . ' -o /tmp/a.out && /usr/bin/time -p /tmp/a.out && rm /tmp/a.out'
+    execute '!clear && g++ --std=c++20 ' . l:file . ' -o /tmp/a.out && /usr/bin/time -p /tmp/a.out && rm /tmp/a.out'
   elseif l:ext ==# 'c'
     execute '!clear && gcc ' . l:file . ' -o /tmp/a.out && /usr/bin/time -p /tmp/a.out && rm /tmp/a.out'
   elseif l:ext ==# 'java'
