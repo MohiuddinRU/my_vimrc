@@ -77,8 +77,15 @@ Plug 'kristijanhusak/vim-dadbod-ui'
 Plug 'kristijanhusak/vim-dadbod-completion'
 Plug 'mechatroner/rainbow_csv'
 
+Plug 'ojroques/vim-oscyank'
+
 
 call plug#end()
+
+
+nmap <leader>y <Plug>OSCYankOperator
+nmap <leader>yy <Plug>OSCYankLine
+vmap <leader>y <Plug>OSCYankVisual
 
 let g:lsc_auto_map = v:true
 
